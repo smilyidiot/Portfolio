@@ -13,35 +13,7 @@ export const profile = {
 export const skills = [
  {
   group: "Languages",
-  items: [
-   "Python (OOP, clean code, packaging)",
-   "SQL",
-   "JavaScript (ES6+)",
-   "Node.js",
-  ],
- },
- {
-  group: "Backend",
-  items: [
-   "REST",
-   "Flask",
-   "FastAPI",
-   "Microservices",
-   "Third-party API integration",
-   "Async",
-   "Multi-threading",
-   "OAuth2.0 / SSO",
-  ],
- },
- {
-  group: "Frontend & Dashboards",
-  items: [
-   "React.js",
-   "JavaScript (ES6+)",
-   "HTML/CSS",
-   "Bootstrap",
-   "Responsive UI",
-  ],
+  items: ["Python", "SQL", "JavaScript", "React.js", "HTML/CSS"],
  },
  {
   group: "Data & Analytics",
@@ -51,43 +23,21 @@ export const skills = [
    "SQLAlchemy",
    "PostgreSQL",
    "MongoDB",
-   "ETL",
    "Apache Airflow",
    "openpyxl",
   ],
  },
  {
   group: "Agentic AI / LLM",
-  items: [
-   "RAG",
-   "AWS Bedrock (Claude)",
-   "Vector databases (ChromaDB)",
-   "LangGraph",
-   "Agentic tool-use",
-  ],
+  items: ["RAG", "AWS Bedrock", "Vector databases (ChromaDB)", "LangGraph"],
  },
  {
   group: "Cloud & DevOps",
-  items: [
-   "AWS",
-   "Docker",
-   "Nginx",
-   "Gunicorn",
-   "Git",
-   "CI/CD (Jenkins, GitHub Actions)",
-  ],
+  items: ["AWS", "Docker", "Nginx", "Git", "CI/CD (Jenkins, GitHub Actions)"],
  },
  {
   group: "Tools & Practices",
-  items: [
-   "PyCharm",
-   "PyTest",
-   "Unit testing",
-   "SonarQube",
-   "Agile/Scrum",
-   "Jira",
-   "VS Code",
-  ],
+  items: ["PyTest", "Unit testing", "SonarQube", "Agile/Scrum", "Jira"],
  },
 ];
 
