@@ -2,38 +2,27 @@
 
 export const profile = {
  name: "Vinayak Rachha",
- title: "Python Developer · Backend · React · Full Stack",
+ title: "Python Developer · Backend · SQL · MongoDB · Full Stack · AWS",
  location: "Mumbai, India",
  email: "vinayakrachha@gmail.com",
  linkedin: "https://www.linkedin.com/in/r-vinayaka/",
+ github: "https://github.com/smilyidiot",
  summary:
-  "Python developer around 4 years designing and shipping AI-driven applications, data pipelines, and analytics tools end to end. Strong in clean, tested, object-oriented Python with Pandas and NumPy for data wrangling, REST API design, SQL and NoSQL data modeling, and React front ends and dashboards. Hands-on with LLM/GenAI features — RAG, prompt engineering, and agent orchestration (function-calling and tool-use) over vector databases (Chroma) — and with resilient incremental ETL from third-party APIs and databases. Owns problems from design through testing, deployment (Docker, AWS, CI/CD), and clear, structured deliverables in Agile teams.",
+  "I'm a Python backend engineer with around 4 years of experience. At current company, I single-handedly built an AI analytics platform consisting of Python APIs over a PostgreSQL warehouse, an LLM agent on AWS Bedrock, and the full deployment on AWS. Before that, at Banyan Cloud, I built Python microservices and data pipelines for a multi-cloud security product, using PostgreSQL, MongoDB and AWS.",
 };
 
 export const skills = [
  {
   group: "Languages",
-  items: ["Python", "SQL", "JavaScript", "React.js", "HTML/CSS"],
- },
- {
-  group: "Data & Analytics",
-  items: [
-   "Pandas",
-   "NumPy",
-   "SQLAlchemy",
-   "PostgreSQL",
-   "MongoDB",
-   "Apache Airflow",
-   "openpyxl",
-  ],
+  items: ["Python", "SQL", "MongoDB", "JavaScript", "React.js"],
  },
  {
   group: "Agentic AI / LLM",
-  items: ["RAG", "AWS Bedrock", "Vector databases (ChromaDB)", "LangGraph"],
+  items: ["AWS Bedrock", "Vector databases (ChromaDB)"],
  },
  {
   group: "Cloud & DevOps",
-  items: ["AWS", "Docker", "Nginx", "Git", "CI/CD (Jenkins, GitHub Actions)"],
+  items: ["AWS", "Docker", "Git", "CI/CD (Jenkins, GitHub Actions)"],
  },
  {
   group: "Tools & Practices",
@@ -92,30 +81,21 @@ export const hobbies = [
 
 export const projects = [
  {
+  name: "Salary Management System",
+  stack: "React.js & Python",
+  demo: "https://salary-management-o1y8.onrender.com/",
+  points: [
+   "Designed to simplify and streamline employee salary management and payroll-related operations.",
+   "It provides a centralized platform to manage employee salary records, organize payroll information, and make salary administration more efficient and accessible.",
+  ],
+ },
+ {
   name: "SIP & Investment Calculator",
   stack: "Python & React",
   demo: "https://smilyidiot.github.io/SIP_calculator/",
   points: [
    "Full-stack SIP and lump-sum investment calculator: a REST API computes compounding projections (total invested, estimated returns, future value) consumed by a React 18 (hooks) + Vite single-page app.",
    "Year-by-year breakdown and a hand-built SVG growth chart with light/dark themes, plus a client-side fallback so the UI works offline; backend math covered by pytest.",
-  ],
- },
- {
-  name: "CoWIN Dashboard",
-  stack: "React.js, Recharts, Node.js, REST API",
-  demo: "https://rvdashboard.ccbp.tech/",
-  points: [
-   "Built a single-page React dashboard that shows India’s CoWIN vaccination data. It fetches the data from a REST API and displays it in three interactive charts.",
-   "Used Recharts to draw a 7-day bar chart which compares Dose 1 and Dose 2 that break vaccinations down by gender and by age group. A loader shows which shows the status of the response data.",
-  ],
- },
- {
-  name: "Country Population Finder",
-  stack: "React.js & Node.js",
-  demo: "https://vinayak01.ccbp.tech/",
-  points: [
-   "Responsive single-page app to search and browse countries with population data, using asynchronous data fetching for live results.",
-   "Client-side live search and filtering, with responsive Bootstrap and CSS layouts for a consistent experience across devices.",
   ],
  },
 ];

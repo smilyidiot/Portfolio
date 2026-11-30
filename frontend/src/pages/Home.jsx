@@ -62,6 +62,14 @@ export default function Home() {
         >
           <LinkedInIcon /> LinkedIn
         </a>
+        <a
+          href={profile.github}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-2 rounded-xl border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-700 transition hover:border-brand hover:text-brand dark:border-slate-700 dark:text-slate-200 dark:hover:border-brand-dark dark:hover:text-brand-dark"
+        >
+          <GitHubIcon /> GitHub
+        </a>
       </div>
 
       {/* Personal: languages + hobbies */}
